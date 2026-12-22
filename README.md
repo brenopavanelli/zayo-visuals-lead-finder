@@ -97,11 +97,11 @@ cp .env.example .env
 
 ### Variáveis de Ambiente
 
-| Variável | Descrição | Exemplo |
-|----------|-----------|---------|
-| `YOUTUBE_API_KEY` | API Key do YouTube Data API | `AIzaSy...` |
-| `GMAIL_USER` | E-mail da conta Zayo Visuals | `zayovisuals@gmail.com` |
-| `GMAIL_APP_PASSWORD` | App Password do Gmail | `abcd efgh ijkl mnop` |
+| Variável | Descrição |
+|----------|-----------|
+| `YOUTUBE_API_KEY` | API Key do YouTube Data API | 
+| `GMAIL_USER` | E-mail da conta Zayo Visuals | 
+| `GMAIL_APP_PASSWORD` | App Password do Gmail | 
 
 ### Execução
 
@@ -245,10 +245,3 @@ O **Zayo Visuals Lead Finder** nasceu da necessidade de escalar a captação de 
 ## 📞 Contato
 
 Desenvolvido por **Breno Pavanelli dos Santos** para Zayo Visuals.
-
----
-
-**Badge de status do projeto:**
-
-[![Build Status](https://github.com/brenopavanelli/zayo-visuals-lead-finder/actions/workflows/ci.yml/badge.svg)](https://github.com/brenopavanelli/zayo-visuals-lead-finder/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
