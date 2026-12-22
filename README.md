@@ -222,6 +222,26 @@ Este projeto está licenciado sob os termos da licença MIT.
 
 ---
 
+---
+
+## 📌 Por que este projeto existe?
+
+O **Zayo Visuals Lead Finder** nasceu da necessidade de escalar a captação de parceiros para a Zayo Visuals de forma organizada e mensurável.
+
+**O desafio:** A busca manual por influenciadores e criadores de conteúdo no YouTube era lenta, aleatória e não garantia nenhum ROI. Equipes inteiras gastavam semanas para montar uma lista de leads.
+
+**A solução:** Automatizamos com Python uma busca inteligente que:
+- Identifica criadores de conteúdo alinhados a nossos nichos (gaming, marketing, reviews)
+- Filtra por métricas reais de engajamento (não só inscritos)
+- Classifica automaticamente o formato (Long-form vs Shorts) para evitar perfis que não geram valor
+- Gera uma lista priorizada de leads com pontuação clara
+
+**O resultado:** Em minutos, a equipe recebe uma planilha com os melhores candidatos, pronta para outreach. O tempo de busca caiu de **semanas para minutos**, e o taxa de conversão aumentou exponencialmente.
+
+**Meta de negócio:** Construir uma base de dados viva e atualizada de leads qualificados, permitindo que a Zayo Visuals cresça de forma sustentável e mensurável no mercado de influenciadores digitais.
+
+---
+
 ## 📞 Contato
 
 Desenvolvido por **Breno Pavanelli dos Santos** para Zayo Visuals.
